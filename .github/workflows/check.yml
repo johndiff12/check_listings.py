@@ -1,4 +1,4 @@
-name: NederWoon check
+name: Nuomos ziurejimas
 
 on:
   schedule:
